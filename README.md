@@ -1,3 +1,5 @@
+> Fork of [aws-samples/bedrock-litellm](https://github.com/aws-samples/bedrock-litellm). The upstream README follows unchanged.
+
 # Migrate to Amazon Bedrock using LiteLLM 
 Some organizations have already built applications that work with OpenAI compatible APIs and would like to switch to Amazon Bedrock -- this guide shows how you can do that without changing app code using LiteLLM.
 
